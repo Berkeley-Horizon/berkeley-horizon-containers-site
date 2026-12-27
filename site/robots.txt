@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://berkeley-horizon.github.io/berkeley-horizon-containers-site/sitemap.xml
