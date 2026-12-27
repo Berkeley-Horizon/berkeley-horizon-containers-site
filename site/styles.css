@@ -379,6 +379,7 @@ h1 span {
   margin-top: 22px;
 }
 .preview-tabs button {
+  min-height: 32px;
   border: 0;
   border-bottom: 2px solid transparent;
   background: transparent;
@@ -1118,6 +1119,7 @@ footer > p {
     margin-top: 19px;
   }
   .preview-tabs button {
+  min-height: 32px;
     font-size: 10px;
   }
   .preview-summary {
