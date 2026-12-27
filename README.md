@@ -4,7 +4,7 @@ Public product site for the FreeBSD-focused Berkeley Horizon Containers dashboar
 
 **Live site:** https://berkeley-horizon.github.io/berkeley-horizon-containers-site/
 
-The dependency-free site is in `site/`. It uses local assets and no analytics, cookies or external fonts. The workspace illustration uses sample data and is explicitly labeled; it is not an application screenshot or a live management connection. The app repository remains private, and project links disclose that access is required.
+The dependency-free site is in `site/`. It uses local assets and no analytics, cookies or external fonts. The hero image is a capture of the current application’s Podman Desktop renderer, using demonstration inventory supplied through fixture APIs. It is not a native FreeBSD desktop capture. Image provenance and source hashes are recorded in `docs/screenshot-provenance.json`. The app repository remains private, and project links disclose that access is required.
 
 ## Preview
 
@@ -12,9 +12,9 @@ The dependency-free site is in `site/`. It uses local assets and no analytics, c
 python3 -m http.server 8080 --directory site
 ```
 
-Run `node --test tests/*.test.cjs` for the dependency-free keyboard-navigation regression test.
+Run `node --test tests/*.test.cjs` for the dependency-free dashboard-image provenance regression test.
 
-Open http://localhost:8080. Check desktop and mobile widths, keyboard tab navigation, all three illustration tabs, FAQ disclosure controls and documentation links. Update availability claims against the app's current validation and releases before publishing them.
+Open http://localhost:8080. Check desktop and mobile widths, keyboard navigation, the full-size dashboard image, FAQ disclosure controls and documentation links. Update availability claims against the app's current validation and releases before publishing them.
 
 ## Publish
 

@@ -1,0 +1,13 @@
+{
+  "application_repository": "Berkeley-Horizon/berkeley-horizon-containers",
+  "application_commit": "87f598d38f323bfb03666e0baad76874f1d15e43",
+  "upstream": "Podman Desktop 1.28.3",
+  "captured_at": "2026-12-27",
+  "capture_method": "Chromium capture of the compiled branded application renderer. Preload APIs supplied demonstration inventory; no production engines or jails were connected. No application components were reconstructed for the image.",
+  "demonstration_data": true,
+  "native_freebsd_desktop_capture": false,
+  "jails_component_sha256": "afbca394390930ded7a9e0c228b112320664878a1190beccd984f6347ce7b1d0",
+  "renderer_bundle_sha256": "d01c4a8dfd84640bdaecbf00365d91eeab741499f65ba8bf3bd9efa705b6f8aa",
+  "image": "site/assets/current-podman-dashboard.png",
+  "image_sha256": "9d9e106f0d5442981f1f17f1931abf0be0a7dc83821da8eae966e6bbe1fe994d"
+}
